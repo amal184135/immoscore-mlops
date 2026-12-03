@@ -1,6 +1,6 @@
 # Paramètres du pipeline immoscore — aucune valeur en dur dans src/
 data:
-  raw: data/raw/train.csv
+  raw: data/raw/data.csv
   processed: data/processed/house_prices_clean.csv
   train: data/processed/train.csv
   test: data/processed/test.csv
@@ -8,7 +8,7 @@ data:
   drop_cols: [Id]          # identifiants sans valeur prédictive
 
 features:
-  corr_threshold: 0.0      # |corr(feature, cible)| minimale sur le train ; 0.0 = toutes les features (= notebook)
+  corr_threshold: 0.6      # |corr(feature, cible)| minimale sur le train ; 0.0 = toutes les features (= notebook)
 
 split:
   test_size: 0.2

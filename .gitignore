@@ -17,8 +17,7 @@ __pycache__/
 models/
 
 # Données (trop lourdes / versionnées à part, ex. DVC)
-data/raw/*.csv
-data/processed/
+data/**/*.csv
 
 # Variables d'environnement / secrets
 .env
