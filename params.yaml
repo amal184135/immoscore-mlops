@@ -1,6 +1,6 @@
 # Paramètres du pipeline immoscore — aucune valeur en dur dans src/
 data:
-  raw: data/raw/train.csv
+  raw: data/raw/data.csv
   processed: data/processed/house_prices_clean.csv
   train: data/processed/train.csv
   test: data/processed/test.csv
